@@ -99,6 +99,7 @@ main{flex:1;padding-block:var(--space-xl)}
 .card__title a{color:var(--c-heading);text-decoration:none;&::after{content:"";position:absolute;inset:0}&:hover{text-decoration:underline}}
 .card__meta{font-style:italic;color:var(--c-muted);font-size:1.05rem}
 .callout{border-left:5px solid var(--p-mauve);background:var(--c-surface);padding:var(--space-m) var(--space-l);font-style:italic;border-radius:0 var(--p-radius) var(--p-radius) 0}
+.search{max-width:32rem}
 .field{margin-bottom:var(--space-m)}
 .field__label{display:block;font-weight:600;margin-bottom:.25rem}
 .field__input{width:100%;min-height:2.75rem;padding:.5rem .8rem;border:1.5px solid var(--c-muted);border-radius:var(--p-radius);background:var(--c-bg);transition:box-shadow .25s,border-color .25s;

@@ -1,14 +1,22 @@
 import {announce} from "./ui.js";
 const load=()=>fetch("data/books.json").then(r=>r.json());
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/’/g,"'");
 const pic=(b,s,sizes,lazy=true)=>`<picture><source type="image/webp" srcset="img/${b.id}-320.webp 320w, img/${b.id}-640.webp 640w" sizes="${sizes}"><img src="img/${b.id}-${s}.jpg" srcset="img/${b.id}-320.jpg 320w, img/${b.id}-640.jpg 640w" sizes="${sizes}" width="${s}" height="${Math.round(s*900/640)}" alt="Couverture de « ${b.titre} »"${lazy?' loading="lazy"':""} decoding="async"></picture>`;
 const card=b=>`<li><article class="card"><div class="card__media">${pic(b,320,"(min-width:64rem) 15rem, (min-width:40rem) 20rem, 90vw")}</div><div class="card__body"><h3 class="card__title"><a href="livre.html?id=${b.id}">${b.titre}</a></h3><p class="card__meta">${b.auteur}, ${b.annee}</p><span class="badge">${b.genre}</span></div></article></li>`;
 export async function initGrid(){
- const grid=document.getElementById("grid"),chips=document.getElementById("chips"),count=document.getElementById("count");
+ const grid=document.getElementById("grid"),chips=document.getElementById("chips"),count=document.getElementById("count"),input=document.getElementById("search");
  const books=await load();
- const draw=g=>{const l=books.filter(b=>!g||b.genre===g);grid.innerHTML=l.map(card).join("");const t=l.length+" livre"+(l.length>1?"s":"")+" affiché"+(l.length>1?"s":"");count.textContent=t;return t};
+ let genre=null,query=input.value;
+ const draw=()=>{
+  const q=norm(query.trim());
+  const l=books.filter(b=>(!genre||b.genre===genre)&&(!q||norm(b.titre).includes(q)||norm(b.auteur).includes(q)));
+  grid.innerHTML=l.map(card).join("");
+  const t=l.length?l.length+" livre"+(l.length>1?"s":"")+" affiché"+(l.length>1?"s":""):"Aucun livre ne correspond à votre recherche";
+  count.textContent=t;return t};
  draw();
+ input.addEventListener("input",()=>{query=input.value;draw()});
  ["Tous",...new Set(books.map(b=>b.genre))].forEach((g,i)=>{const c=document.createElement("button");c.type="button";c.className="chip";c.textContent=g;c.setAttribute("aria-pressed",i===0);
-  c.addEventListener("click",()=>{chips.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));announce(draw(i===0?null:g))});chips.append(c)});
+  c.addEventListener("click",()=>{chips.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));genre=i===0?null:g;announce(draw())});chips.append(c)});
 }
 export async function initDetail(){
  const root=document.getElementById("detail"),id=new URLSearchParams(location.search).get("id");

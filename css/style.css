@@ -114,3 +114,6 @@ main{flex:1;padding-block:var(--space-xl)}
 .skip{position:absolute;left:-999px;top:.5rem;z-index:9;background:var(--p-wood);color:var(--p-linen);padding:.6rem 1rem;&:focus{left:.5rem}}
 .center{text-align:center}.mt{margin-top:var(--space-m)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}}
+[hidden]{display:none!important}
+
+.search .btn{margin-top:var(--space-s);min-height:2.4rem;font-size:1rem}

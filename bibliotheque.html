@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bibliothèque · Le Cabinet Victorien</title>
-<meta name="description" content="Dix livres de l’époque victorienne, filtrables par genre.">
+<meta name="description" content="Dix livres de l’époque victorienne, filtrables par genre, titre ou auteur.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +22,12 @@
 </div></header>
 <div id="live" class="sr-only" role="status"></div>
 <main id="contenu" tabindex="-1"><div class="wrap">
-<h1>Bibliothèque</h1><div class="divider" aria-hidden="true"><svg><use href="img/icons.svg#i-fleur"/></svg></div><div class="chips" id="chips" role="group" aria-label="Filtrer par genre"></div><p id="count" aria-live="polite"></p>
+<h1>Bibliothèque</h1><div class="divider" aria-hidden="true"><svg><use href="img/icons.svg#i-fleur"/></svg></div><div class="chips" id="chips" role="group" aria-label="Filtrer par genre"></div>
+<div class="search field" role="search">
+<label class="field__label" for="search">Rechercher un titre ou un auteur</label>
+<input class="field__input" type="search" id="search" autocomplete="off" placeholder="Ex. : Dickens, Dracula…">
+</div>
+<p id="count" aria-live="polite"></p>
 <ul class="grid" id="grid"></ul><noscript><p class="callout">La bibliothèque demande JavaScript pour s’afficher.</p></noscript>
 </div></main>
 <footer class="site-footer"><div class="wrap"><p>Le Cabinet Victorien, site pédagogique. Aucun texte de livre n’est reproduit.</p></div></footer>

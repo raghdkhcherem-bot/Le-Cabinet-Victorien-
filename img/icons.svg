@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-menu" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18v2H3zm0 6h18v2H3zm0 6h18v2H3z"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 14.5A8 8 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></symbol>
+<symbol id="i-crown" viewBox="0 0 100 70"><path fill="currentColor" d="M18 56 12 22l18 16 20-28 20 28 18-16-6 34zM18 58h64v8H18z"/></symbol>
+<symbol id="i-fleur" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c2 3 2 6 0 8-2-2-2-5 0-8zm-8 8c3 0 5 1 6 3-2 2-5 1-6-3zm16 0c-1 4-4 5-6 3 1-2 3-3 6-3zM11 14h2v8h-2zm-5 2c2-1 4 0 5 2-2 1-4 1-5-2zm12 0c-1 3-3 3-5 2 1-2 3-3 5-2z"/></symbol>
+</svg>

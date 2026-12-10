@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Cabinet Victorien, voyage dans l’ère victorienne</title>
+<meta name="description" content="Encyclopédie et bibliothèque numérique consacrées à l’époque victorienne.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&amp;family=Cormorant+Garamond:ital,wght@0,600;1,600&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body data-page="accueil">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header"><div class="wrap site-header__bar">
+<a class="brand" href="index.html"><svg class="brand__icon" aria-hidden="true"><use href="img/icons.svg#i-crown"/></svg>Le Cabinet Victorien</a>
+<div class="site-header__tools"><button class="icon-btn" id="theme-btn" type="button" aria-pressed="false" aria-label="Thème sombre"><svg aria-hidden="true"><use href="img/icons.svg#i-moon"/></svg></button>
+<button class="icon-btn icon-btn--menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg aria-hidden="true"><use href="img/icons.svg#i-menu"/></svg></button></div>
+<nav class="site-nav" aria-label="Navigation principale"><ul class="site-nav__list" id="menu"><li><a class="site-nav__link" href="index.html" aria-current="page">Accueil</a></li><li><a class="site-nav__link" href="encyclopedie.html">Encyclopédie</a></li><li><a class="site-nav__link" href="bibliotheque.html">Bibliothèque</a></li><li><a class="site-nav__link" href="contact.html">Contact</a></li></ul></nav>
+</div></header>
+<div id="live" class="sr-only" role="status"></div>
+<main id="contenu" tabindex="-1"><div class="wrap">
+<section class="frame hero" aria-labelledby="h1">
+<svg class="hero__crown" aria-hidden="true"><use href="img/icons.svg#i-crown"/></svg>
+<p class="hero__kicker">Bienvenue au</p><h1 id="h1">Cabinet Victorien</h1>
+<p class="hero__lead">Explorez. Découvrez. Voyagez dans le temps, de 1837 à 1901.</p>
+<a class="btn" href="bibliotheque.html">Entrer dans la bibliothèque</a></section>
+<section class="section" aria-labelledby="salles"><h2 id="salles" class="center">Deux salles à parcourir</h2><div class="divider" aria-hidden="true"><svg><use href="img/icons.svg#i-fleur"/></svg></div>
+<div class="rooms"><article class="frame"><h3>Salle des savoirs</h3><p>Société, politique, industrie, mode, lettres, art et vie quotidienne.</p><p class="mt"><a href="encyclopedie.html">Lire les articles</a></p></article>
+<article class="frame"><h3>Bibliothèque</h3><p>Dix livres de l’époque : sept romans ou nouvelles et trois essais.</p><p class="mt"><a href="bibliotheque.html">Parcourir les livres</a></p></article>
+<article class="frame"><h3>Écrivez-nous</h3><p>Une question, une correction, une suggestion de lecture ?</p><p class="mt"><a href="contact.html">Ouvrir le formulaire</a></p></article></div></section>
+<section class="section frame" id="featured" aria-live="off"><noscript><p>La sélection du jour demande JavaScript. <a href="bibliotheque.html">Voir la bibliothèque</a>.</p></noscript></section>
+</div></main>
+<footer class="site-footer"><div class="wrap"><p>Le Cabinet Victorien, site pédagogique. Aucun texte de livre n’est reproduit.</p></div></footer>
+</body>
+</html>

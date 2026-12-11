@@ -1,0 +1,58 @@
+/* Champs de formulaire : libellé, saisie, message d'erreur, statut */
+
+.field {
+  margin-bottom: var(--space-m);
+}
+
+.field__label {
+  display: block;
+  margin-bottom: var(--space-xs);
+  font-weight: 600;
+}
+
+.field__input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: var(--space-s) 0.8rem;
+  border: 1.5px solid var(--c-muted);
+  border-radius: var(--radius-m);
+  background: var(--c-bg);
+  transition:
+    box-shadow 0.25s,
+    border-color 0.25s;
+
+  /* le contour global :focus-visible reste actif ; le halo s'y ajoute */
+  &:focus {
+    border-color: var(--c-accent);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--c-accent) 50%, transparent);
+  }
+
+  &[aria-invalid="true"] {
+    border: 2px solid var(--c-error);
+  }
+}
+
+.field__error {
+  margin-top: var(--space-xs);
+  font-size: var(--text-s);
+  font-weight: 600;
+  color: var(--c-error);
+
+  &:empty {
+    display: none;
+  }
+}
+
+/* Barre de recherche : champ + bouton « Effacer » */
+.search {
+  max-width: 32rem;
+
+  & .btn {
+    margin-top: var(--space-s);
+  }
+}
+
+.form-status {
+  margin-top: var(--space-m);
+  font-weight: 600;
+}

@@ -1,0 +1,10 @@
+/* Étiquette : genre, thème, rubrique */
+
+.badge {
+  display: inline-block;
+  padding: 0 0.75rem;
+  border: 1px solid var(--c-accent);
+  border-radius: var(--radius-s);
+  font: italic var(--text-s) / 1.6 var(--font-text);
+  color: var(--c-muted);
+}

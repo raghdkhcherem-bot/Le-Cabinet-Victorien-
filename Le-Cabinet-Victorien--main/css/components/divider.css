@@ -1,0 +1,23 @@
+/* Séparateur : rang de perles avec une fleur au centre */
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-m);
+  margin-block: var(--space-m);
+  color: var(--c-accent);
+
+  &::before,
+  &::after {
+    content: "";
+    flex: 1;
+    height: 0.8rem;
+    background: var(--gradient-pearl) 0 50% / 0.85rem 0.8rem repeat-x;
+  }
+
+  & svg {
+    flex: none;
+    width: 1.7rem;
+    height: 1.7rem;
+  }
+}

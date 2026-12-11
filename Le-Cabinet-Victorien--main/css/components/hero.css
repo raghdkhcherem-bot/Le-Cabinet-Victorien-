@@ -1,0 +1,52 @@
+/* Cartouche d'accueil : le moment fort de la page. Toujours sombre. */
+
+.hero {
+  --c-focus: var(--c-on-wood-accent);
+
+  padding: var(--space-xl) var(--space-l);
+  border: 3px double var(--c-on-wood-accent);
+  border-radius: var(--radius-xl) var(--radius-xl) var(--radius-m) var(--radius-m);
+  color: var(--c-on-wood);
+  text-align: center;
+  background-color: var(--c-hero-bg);
+  background-repeat: no-repeat;
+  background-image:
+    radial-gradient(ellipse 60% 55% at 50% 0, color-mix(in srgb, var(--c-on-wood-accent) 45%, transparent), transparent 70%),
+    radial-gradient(circle at 12% 18%, color-mix(in srgb, var(--c-on-wood-strong) 18%, transparent) 0 0.15rem, transparent 0.5rem),
+    radial-gradient(circle at 88% 18%, color-mix(in srgb, var(--c-on-wood-strong) 18%, transparent) 0 0.15rem, transparent 0.5rem),
+    var(--texture-wood-grain);
+
+  /* le bouton prend les couleurs de l'or */
+  & .btn {
+    --btn-bg: var(--c-on-wood-accent);
+    --btn-fg: var(--c-hero-bg);
+    --btn-line: var(--c-hero-bg);
+    --btn-border: var(--c-on-wood-strong);
+  }
+}
+
+.hero__crown {
+  width: 5.5rem;
+  height: 3.8rem;
+  margin: 0 auto var(--space-s);
+  color: var(--c-on-wood-accent);
+}
+
+.hero__kicker {
+  margin-inline: auto; /* centre le paragraphe malgré son max-width */
+  font: italic 1.6rem var(--font-display);
+}
+
+.hero__title {
+  padding-bottom: 0.1em;
+  background: var(--gradient-gold);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: var(--c-on-wood-accent); /* repli si le dégradé n'est pas supporté */
+}
+
+.hero__lead {
+  margin: var(--space-m) auto var(--space-l);
+  color: inherit;
+}

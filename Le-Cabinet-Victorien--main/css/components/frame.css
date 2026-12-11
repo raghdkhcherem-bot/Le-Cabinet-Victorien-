@@ -1,0 +1,38 @@
+/* Cadre boiserie : filet doré, équerres aux quatre coins, double liseré.
+   Les équerres sont 8 traits (2 par coin) dessinés en arrière-plan. */
+
+.frame {
+  --corner: linear-gradient(var(--c-accent), var(--c-accent));
+  --corner-gap: 0.45rem; /* distance au bord */
+  --corner-len: 1.4rem; /* longueur d'un trait */
+
+  position: relative;
+  padding: var(--space-l);
+  border: 1px solid var(--c-accent);
+  border-radius: var(--radius-m);
+  background-color: var(--c-surface);
+  background-repeat: no-repeat;
+  background-image:
+    var(--corner), var(--corner), /* haut gauche */
+    var(--corner), var(--corner), /* haut droite */
+    var(--corner), var(--corner), /* bas gauche */
+    var(--corner), var(--corner); /* bas droite */
+  background-position:
+    top var(--corner-gap) left var(--corner-gap),
+    top var(--corner-gap) left var(--corner-gap),
+    top var(--corner-gap) right var(--corner-gap),
+    top var(--corner-gap) right var(--corner-gap),
+    bottom var(--corner-gap) left var(--corner-gap),
+    bottom var(--corner-gap) left var(--corner-gap),
+    bottom var(--corner-gap) right var(--corner-gap),
+    bottom var(--corner-gap) right var(--corner-gap);
+  background-size:
+    var(--corner-len) 2px, 2px var(--corner-len),
+    var(--corner-len) 2px, 2px var(--corner-len),
+    var(--corner-len) 2px, 2px var(--corner-len),
+    var(--corner-len) 2px, 2px var(--corner-len);
+  box-shadow:
+    0 0 0 0.3rem var(--c-bg),
+    0 0 0 calc(0.3rem + 1px) var(--c-accent),
+    var(--shadow-frame);
+}

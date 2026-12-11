@@ -1,0 +1,84 @@
+/* Éléments HTML nus : typographie, liens, focus */
+
+html {
+  scroll-padding-top: 6rem; /* l'en-tête est collant */
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  font: var(--text-body) / 1.7 var(--font-text);
+  color: var(--c-text);
+  background:
+    radial-gradient(ellipse at 50% -10%, color-mix(in srgb, var(--c-accent) 22%, transparent), transparent 60%),
+    radial-gradient(ellipse at 100% 100%, color-mix(in srgb, var(--c-highlight) 14%, transparent), transparent 55%),
+    var(--texture-paper),
+    var(--c-bg);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+  color: var(--c-heading);
+}
+
+h1 {
+  font-size: var(--text-h1);
+  font-style: italic;
+}
+
+h2 {
+  font-size: var(--text-h2);
+}
+
+h3 {
+  font-size: var(--text-h3);
+}
+
+p {
+  max-width: 64ch;
+
+  & + p {
+    margin-top: var(--space-s);
+  }
+}
+
+/* Texte d'introduction sous un titre (classe .lead) */
+.lead {
+  margin-block: var(--space-m);
+  font-size: var(--text-lead);
+  font-style: italic;
+  color: var(--c-muted);
+}
+
+a {
+  color: var(--c-link);
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+}
+
+/* Focus clavier visible partout (WCAG 2.4.7 / 2.4.11) */
+:focus-visible {
+  outline: 3px solid var(--c-focus);
+  outline-offset: 3px;
+}
+
+/* <main> reçoit le focus du lien d'évitement sans halo */
+main:focus {
+  outline: none;
+}
+
+::placeholder {
+  color: var(--c-muted);
+  opacity: 1;
+}
+
+::selection {
+  background: var(--c-highlight);
+  color: var(--c-on-highlight);
+}

@@ -1,0 +1,147 @@
+/* ==========================================================================
+   Design tokens sur deux niveaux
+
+   Niveau 1 · primitives (--p-*)  : valeurs brutes, sans intention.
+   Niveau 2 · sémantiques         : rôle dans l'interface (--c-*, --space-*,
+                                    --text-*, --radius-*, --shadow-*…).
+
+   Règle : les composants n'utilisent QUE le niveau 2.
+   Thème : chaque couleur qui change en mode sombre est écrite une seule fois
+   avec light-dark(clair, sombre). Le mode suit le système par défaut ; le
+   bouton de thème force data-theme="light" ou "dark" sur <html>.
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  /* ---------- Niveau 1 : primitives ---------- */
+
+  /* couleurs */
+  --p-linen: #fff9f3;
+  --p-latte-50: #f6e9d7;
+  --p-latte: #dbc4a5;
+  --p-parchment: #f5e6cf;
+  --p-sand: #cdb59a;
+  --p-weathered: #a08670;
+  --p-clockwork: #72583e;
+  --p-cafe: #443223;
+  --p-umber: #3a291d;
+  --p-night: #2a1d14;
+  --p-wood: #1d140d;
+  --p-olive: #44422d;
+  --p-mauve: #755151;
+  --p-mauve-lt: #e2bcbc;
+  --p-gold: #b58d4a;
+  --p-gold-lt: #d9b671;
+  --p-gold-pale: #f3dba3;
+  --p-gold-soft: #e6c887;
+  --p-red: #8a2a2a;
+  --p-red-lt: #ffb4a8;
+
+  /* espacements */
+  --p-space-1: 0.25rem;
+  --p-space-2: 0.5rem;
+  --p-space-3: 1rem;
+  --p-space-4: 1.75rem;
+  --p-space-5: 3rem;
+
+  /* rayons */
+  --p-radius-1: 0.2rem;
+  --p-radius-2: 0.35rem;
+  --p-radius-3: 0.5rem;
+  --p-radius-4: 2.2rem;
+
+  /* polices (2 familles) */
+  --p-font-display: "Cormorant Garamond", Georgia, serif;
+  --p-font-text: "EB Garamond", Georgia, serif;
+
+  /* ---------- Niveau 2 : sémantiques ---------- */
+
+  /* surfaces et texte (changent selon le thème) */
+  --c-bg: light-dark(var(--p-linen), var(--p-night));
+  --c-surface: light-dark(var(--p-latte-50), var(--p-umber));
+  --c-text: light-dark(var(--p-cafe), var(--p-latte));
+  --c-heading: light-dark(var(--p-cafe), var(--p-parchment));
+  --c-muted: light-dark(var(--p-clockwork), var(--p-sand));
+  --c-accent: light-dark(var(--p-gold), var(--p-gold-lt));
+  --c-link: light-dark(var(--p-mauve), var(--p-mauve-lt));
+  --c-error: light-dark(var(--p-red), var(--p-red-lt));
+  --c-focus: light-dark(var(--p-mauve), var(--p-gold-lt));
+  --c-wood: light-dark(var(--p-cafe), var(--p-wood));
+
+  /* identiques dans les deux thèmes */
+  --c-brand: var(--p-olive);
+  --c-on-brand: var(--p-linen);
+  --c-highlight: var(--p-mauve);
+  --c-on-highlight: var(--p-linen);
+  --c-deep: var(--p-wood);
+  --c-hero-bg: var(--p-cafe);
+
+  /* texte posé sur le bois (en-tête, pied de page, hero) */
+  --c-on-wood: var(--p-latte);
+  --c-on-wood-strong: var(--p-linen);
+  --c-on-wood-accent: var(--p-gold-lt);
+
+  /* espacements */
+  --space-xs: var(--p-space-1);
+  --space-s: var(--p-space-2);
+  --space-m: var(--p-space-3);
+  --space-l: var(--p-space-4);
+  --space-xl: var(--p-space-5);
+
+  /* rayons */
+  --radius-s: var(--p-radius-1);
+  --radius-m: var(--p-radius-2);
+  --radius-l: var(--p-radius-3);
+  --radius-xl: var(--p-radius-4);
+
+  /* typographie */
+  --font-display: var(--p-font-display);
+  --font-text: var(--p-font-text);
+  --text-s: 1.05rem;
+  --text-m: 1.15rem;
+  --text-body: clamp(1.15rem, 1.05rem + 0.45vw, 1.32rem);
+  --text-lead: 1.4rem;
+  --text-h3: 1.5rem;
+  --text-h2: clamp(1.9rem, 1.3rem + 2.2vw, 2.8rem);
+  --text-h1: clamp(2.8rem, 1.6rem + 6vw, 5.6rem);
+
+  /* largeur du contenu : 74rem max, marge latérale de 1,1rem de chaque côté */
+  --wrap-width: min(100% - 2.2rem, 74rem);
+
+  /* ombres */
+  --shadow-card: 0 6px 14px color-mix(in srgb, var(--p-wood) 25%, transparent);
+  --shadow-card-hover: 0 16px 22px color-mix(in srgb, var(--p-wood) 35%, transparent);
+  --shadow-frame: 0 10px 24px color-mix(in srgb, var(--p-wood) 25%, transparent);
+  --shadow-header: 0 6px 14px rgb(0 0 0 / 0.35);
+
+  /* textures et dégradés décoratifs */
+  --texture-wood-grain: repeating-linear-gradient(
+    90deg,
+    transparent 0 0.35rem,
+    rgb(0 0 0 / 0.14) 0.35rem 0.4rem
+  );
+  --texture-paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .33 0 0 0 0 .2 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+  --gradient-gold: linear-gradient(
+    180deg,
+    var(--p-gold-pale),
+    var(--p-gold) 60%,
+    var(--p-gold-soft)
+  );
+  --gradient-pearl: radial-gradient(
+    circle at 35% 35%,
+    var(--p-linen) 0 18%,
+    var(--p-latte) 45%,
+    var(--p-weathered) 62%,
+    transparent 66%
+  );
+}
+
+/* Choix explicite de l'utilisateur (bouton de thème) */
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}

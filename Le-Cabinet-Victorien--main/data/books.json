@@ -1,0 +1,152 @@
+[
+ {
+  "id": "jane-eyre",
+  "titre": "Jane Eyre",
+  "auteur": "Charlotte Brontë",
+  "annee": 1847,
+  "genre": "Roman",
+  "couleur": "#6b2d3a",
+  "resume": "Une jeune orpheline devenue gouvernante défend son indépendance morale face à un maître de maison plein de secrets.",
+  "contexte": "Publié sous pseudonyme, le roman impose une héroïne qui parle en son nom propre.",
+  "themes": [
+   "indépendance",
+   "classe sociale",
+   "morale"
+  ]
+ },
+ {
+  "id": "hauts-de-hurlevent",
+  "titre": "Les Hauts de Hurlevent",
+  "auteur": "Emily Brontë",
+  "annee": 1847,
+  "genre": "Roman",
+  "couleur": "#4d3a5c",
+  "resume": "Sur la lande du Yorkshire, deux familles sont broyées par une passion et une rancune qui traversent les générations.",
+  "contexte": "Construit en récits emboîtés, il déroute la critique à sa parution.",
+  "themes": [
+   "passion",
+   "vengeance",
+   "nature"
+  ]
+ },
+ {
+  "id": "grandes-esperances",
+  "titre": "Grandes Espérances",
+  "auteur": "Charles Dickens",
+  "annee": 1861,
+  "genre": "Roman",
+  "couleur": "#3f5a46",
+  "resume": "Pip, jeune garçon pauvre, reçoit une fortune inattendue et découvre ce qu’elle lui coûte.",
+  "contexte": "Paru d’abord en feuilleton hebdomadaire, comme beaucoup de romans de l’époque.",
+  "themes": [
+   "ambition",
+   "argent",
+   "gratitude"
+  ]
+ },
+ {
+  "id": "une-etude-en-rouge",
+  "titre": "Une étude en rouge",
+  "auteur": "Arthur Conan Doyle",
+  "annee": 1887,
+  "genre": "Roman",
+  "couleur": "#7b2a2a",
+  "resume": "Première enquête de Sherlock Holmes et du docteur Watson : la méthode déductive affronte un crime étrange.",
+  "contexte": "Il inaugure une série qui popularise le roman policier.",
+  "themes": [
+   "enquête",
+   "science",
+   "Londres"
+  ]
+ },
+ {
+  "id": "jekyll-et-hyde",
+  "titre": "Dr Jekyll et Mr Hyde",
+  "auteur": "Robert Louis Stevenson",
+  "annee": 1886,
+  "genre": "Nouvelle",
+  "couleur": "#35493d",
+  "resume": "Un médecin respecté mène une double vie dont il perd peu à peu le contrôle.",
+  "contexte": "Le récit interroge l’hypocrisie d’une société attachée à sa respectabilité.",
+  "themes": [
+   "dualité",
+   "respectabilité",
+   "science"
+  ]
+ },
+ {
+  "id": "dorian-gray",
+  "titre": "Le Portrait de Dorian Gray",
+  "auteur": "Oscar Wilde",
+  "annee": 1890,
+  "genre": "Roman",
+  "couleur": "#5b3a60",
+  "resume": "Un jeune homme reste beau tandis que son portrait vieillit à sa place et porte les traces de sa conduite.",
+  "contexte": "Roman de l’esthétisme, il fait scandale à sa publication.",
+  "themes": [
+   "beauté",
+   "morale",
+   "art"
+  ]
+ },
+ {
+  "id": "dracula",
+  "titre": "Dracula",
+  "auteur": "Bram Stoker",
+  "annee": 1897,
+  "genre": "Roman",
+  "couleur": "#2f2a3f",
+  "resume": "Par lettres et journaux intimes, un groupe d’amis traque un comte venu de Transylvanie jusqu’à Londres.",
+  "contexte": "Il mêle peurs anciennes et modernité : télégraphe, sténographie, transfusion.",
+  "themes": [
+   "peur",
+   "modernité",
+   "l’étranger"
+  ]
+ },
+ {
+  "id": "de-la-liberte",
+  "titre": "De la liberté",
+  "auteur": "John Stuart Mill",
+  "annee": 1859,
+  "genre": "Essai",
+  "couleur": "#7a5a3a",
+  "resume": "Réflexion sur les limites du pouvoir de la société sur l’individu et sur la liberté d’opinion.",
+  "contexte": "Texte majeur du libéralisme, toujours cité dans les débats sur la liberté d’expression.",
+  "themes": [
+   "liberté",
+   "société",
+   "opinion"
+  ]
+ },
+ {
+  "id": "origine-des-especes",
+  "titre": "L’Origine des espèces",
+  "auteur": "Charles Darwin",
+  "annee": 1859,
+  "genre": "Essai",
+  "couleur": "#4a5b3a",
+  "resume": "Exposé de la sélection naturelle, qui bouleverse l’idée que l’on se fait du vivant.",
+  "contexte": "Sa publication nourrit un vaste débat scientifique et religieux.",
+  "themes": [
+   "science",
+   "évolution",
+   "nature"
+  ]
+ },
+ {
+  "id": "classe-laborieuse",
+  "titre": "La Situation de la classe laborieuse en Angleterre",
+  "auteur": "Friedrich Engels",
+  "annee": 1845,
+  "genre": "Essai",
+  "couleur": "#5a3438",
+  "resume": "Enquête sur les conditions de vie des ouvriers dans les villes industrielles.",
+  "contexte": "Il documente l’envers de la révolution industrielle, à Manchester notamment.",
+  "themes": [
+   "industrie",
+   "pauvreté",
+   "ville"
+  ]
+ }
+]

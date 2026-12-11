@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bibliothèque · Le Cabinet Victorien</title>
+    <meta name="description" content="Dix livres de l’époque victorienne, filtrables par genre, titre ou auteur.">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fff9f3" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#2a1d14" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&amp;family=Cormorant+Garamond:ital,wght@0,600;1,600&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css">
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body data-page="bibliotheque">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="site-header">
+      <div class="wrap site-header__bar">
+        <a class="brand" href="index.html">
+          <svg class="brand__icon" aria-hidden="true"><use href="img/icons.svg#i-crown" /></svg>
+          Le Cabinet Victorien
+        </a>
+        <div class="site-header__tools">
+          <button class="icon-btn" id="theme-btn" type="button" aria-pressed="false" aria-label="Thème sombre">
+            <svg aria-hidden="true"><use href="img/icons.svg#i-moon" /></svg>
+          </button>
+          <button class="icon-btn icon-btn--menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+            <svg aria-hidden="true"><use href="img/icons.svg#i-menu" /></svg>
+          </button>
+        </div>
+        <nav class="site-nav" aria-label="Navigation principale">
+          <ul class="site-nav__list" id="menu">
+            <li><a class="site-nav__link" href="index.html">Accueil</a></li>
+            <li><a class="site-nav__link" href="encyclopedie.html">Encyclopédie</a></li>
+            <li><a class="site-nav__link" href="bibliotheque.html" aria-current="page">Bibliothèque</a></li>
+            <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu" tabindex="-1">
+      <div class="wrap">
+        <h1>Bibliothèque</h1>
+        <div class="divider" aria-hidden="true">
+          <svg><use href="img/icons.svg#i-fleur" /></svg>
+        </div>
+
+        <noscript>
+          <p class="callout">La bibliothèque demande JavaScript pour s’afficher.</p>
+        </noscript>
+
+        <div class="search field" role="search">
+          <label class="field__label" for="search">Rechercher un titre ou un auteur</label>
+          <input class="field__input" type="search" id="search" autocomplete="off" placeholder="Ex. : Dickens, Dracula…">
+          <button class="btn btn--small" id="search-reset" type="button" hidden>Effacer</button>
+        </div>
+
+        <div class="chips" id="chips" role="group" aria-label="Filtrer par genre"></div>
+
+        <h2 class="sr-only">Résultats</h2>
+        <p id="count" role="status"></p>
+
+        <ul class="grid mt" id="grid" aria-label="Liste des livres"></ul>
+
+        <p id="empty" class="callout mt" hidden>
+          Aucun livre ne correspond à votre recherche. Essayez un autre titre, un autre auteur ou un autre genre.
+        </p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>Le Cabinet Victorien, site pédagogique. Aucun texte de livre n’est reproduit.</p>
+      </div>
+    </footer>
+  </body>
+</html>

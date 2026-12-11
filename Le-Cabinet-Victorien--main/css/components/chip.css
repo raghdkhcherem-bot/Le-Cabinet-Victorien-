@@ -1,0 +1,30 @@
+/* Puce de filtre : bouton à bascule (aria-pressed) */
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+  margin-block: var(--space-m);
+}
+
+.chip {
+  min-height: 2.75rem;
+  padding: 0 1.3rem;
+  border: 1px solid var(--c-muted);
+  border-radius: var(--radius-m);
+  background: transparent;
+  cursor: pointer;
+  transition:
+    transform 0.15s,
+    background 0.2s;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &[aria-pressed="true"] {
+    background: var(--c-highlight);
+    border-color: var(--c-accent);
+    color: var(--c-on-highlight);
+  }
+}

@@ -1,0 +1,46 @@
+/* Bouton « livre relié » : liseré doré, ombre portée qui s'écrase au clic.
+   Se personnalise via ses variables (voir .hero pour un exemple). */
+
+.btn {
+  --btn-bg: var(--c-brand);
+  --btn-fg: var(--c-on-brand);
+  --btn-line: var(--c-accent);
+  --btn-border: var(--c-accent);
+  --btn-lift: 4px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0 1.5rem;
+  border: 1px solid var(--btn-border);
+  border-radius: var(--radius-m);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-size: var(--text-m);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow:
+    inset 0 0 0 3px var(--btn-bg),
+    inset 0 0 0 4px var(--btn-line),
+    0 var(--btn-lift) 0 var(--c-deep);
+  transition:
+    transform 0.15s,
+    box-shadow 0.15s;
+
+  &:hover {
+    --btn-lift: 6px;
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    --btn-lift: 1px;
+    transform: translateY(3px);
+  }
+}
+
+.btn--small {
+  min-height: 2.5rem;
+  font-size: var(--text-s);
+}

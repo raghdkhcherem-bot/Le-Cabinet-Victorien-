@@ -1,0 +1,59 @@
+/* Mises en page : conteneur et grilles. Aucun style décoratif ici. */
+
+.wrap {
+  width: var(--wrap-width);
+  margin-inline: auto;
+}
+
+main {
+  flex: 1;
+  padding-block: var(--space-xl);
+}
+
+.section {
+  margin-top: var(--space-xl);
+}
+
+/* Pile verticale (liste d'articles) */
+.stack {
+  display: grid;
+  gap: var(--space-xl);
+}
+
+/* Grille de cartes : 1 colonne, puis 2, puis 4.
+   Chaque cellule est un conteneur : la carte s'adapte à SA largeur. */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-l);
+
+  & > li {
+    container-type: inline-size;
+  }
+
+  @media (min-width: 40rem) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: 64rem) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Variante : trois entrées de l'accueil */
+.grid--rooms {
+  @media (min-width: 40rem) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Deux colonnes : colonne latérale de 20rem + contenu */
+.split {
+  display: grid;
+  gap: var(--space-l);
+
+  @media (min-width: 48rem) {
+    grid-template-columns: 20rem 1fr;
+    align-items: start;
+  }
+}

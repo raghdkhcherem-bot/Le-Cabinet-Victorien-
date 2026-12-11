@@ -1,0 +1,27 @@
+/* Utilitaires : à usage ponctuel, ils l'emportent sur tout le reste */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.center {
+  text-align: center;
+}
+
+.mt {
+  margin-top: var(--space-m);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

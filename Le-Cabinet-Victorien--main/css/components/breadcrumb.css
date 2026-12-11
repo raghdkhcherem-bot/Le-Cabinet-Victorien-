@@ -1,0 +1,15 @@
+/* Fil d'Ariane */
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+  margin-bottom: var(--space-m);
+  font-size: var(--text-s);
+}
+
+.crumbs__item + .crumbs__item::before {
+  content: "❧";
+  margin-right: var(--space-s);
+  color: var(--c-accent);
+}

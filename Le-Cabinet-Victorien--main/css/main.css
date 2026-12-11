@@ -1,0 +1,36 @@
+/* ==========================================================================
+   Le Cabinet Victorien · point d'entrée CSS
+   Style « Bibliothèque boisée »
+
+   Ordre des couches (la dernière gagne, quelle que soit la spécificité) :
+   reset → tokens → base → layout → components → utilities
+   Cet ordre est fixé par l'ordre des @import ci-dessous : ne pas les permuter.
+
+   Points de rupture utilisés partout (mobile-first, en min-width) :
+     40rem  2 colonnes        48rem  navigation étendue + fiche en 2 colonnes
+     64rem  4 colonnes
+   ========================================================================== */
+
+@import url("reset.css") layer(reset);
+@import url("tokens.css") layer(tokens);
+@import url("base.css") layer(base);
+@import url("layout.css") layer(layout);
+
+/* Composants : un fichier par composant */
+@import url("components/skip-link.css") layer(components);
+@import url("components/header.css") layer(components);
+@import url("components/icon-button.css") layer(components);
+@import url("components/button.css") layer(components);
+@import url("components/frame.css") layer(components);
+@import url("components/hero.css") layer(components); /* après frame : il en surcharge le fond */
+@import url("components/divider.css") layer(components);
+@import url("components/card.css") layer(components);
+@import url("components/badge.css") layer(components);
+@import url("components/chip.css") layer(components);
+@import url("components/form.css") layer(components);
+@import url("components/callout.css") layer(components);
+@import url("components/breadcrumb.css") layer(components);
+@import url("components/toc.css") layer(components);
+@import url("components/footer.css") layer(components);
+
+@import url("utilities.css") layer(utilities);

@@ -1,0 +1,15 @@
+/* Lien d'évitement : visible uniquement au focus clavier */
+
+.skip-link {
+  position: absolute;
+  top: var(--space-s);
+  left: -999px;
+  z-index: 9;
+  padding: 0.6rem var(--space-m);
+  background: var(--c-deep);
+  color: var(--c-on-wood-strong);
+
+  &:focus {
+    left: var(--space-s);
+  }
+}

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Encyclopédie · Le Cabinet Victorien</title>
+    <meta name="description" content="Sept articles sur la société, la politique, l’industrie, la mode, la littérature, l’art et la vie quotidienne victoriennes.">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fff9f3" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#2a1d14" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&amp;family=Cormorant+Garamond:ital,wght@0,600;1,600&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css">
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body data-page="encyclopedie">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="site-header">
+      <div class="wrap site-header__bar">
+        <a class="brand" href="index.html">
+          <svg class="brand__icon" aria-hidden="true"><use href="img/icons.svg#i-crown" /></svg>
+          Le Cabinet Victorien
+        </a>
+        <div class="site-header__tools">
+          <button class="icon-btn" id="theme-btn" type="button" aria-pressed="false" aria-label="Thème sombre">
+            <svg aria-hidden="true"><use href="img/icons.svg#i-moon" /></svg>
+          </button>
+          <button class="icon-btn icon-btn--menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+            <svg aria-hidden="true"><use href="img/icons.svg#i-menu" /></svg>
+          </button>
+        </div>
+        <nav class="site-nav" aria-label="Navigation principale">
+          <ul class="site-nav__list" id="menu">
+            <li><a class="site-nav__link" href="index.html">Accueil</a></li>
+            <li><a class="site-nav__link" href="encyclopedie.html" aria-current="page">Encyclopédie</a></li>
+            <li><a class="site-nav__link" href="bibliotheque.html">Bibliothèque</a></li>
+            <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu" tabindex="-1">
+      <div class="wrap">
+        <h1>Encyclopédie</h1>
+        <p class="lead">Sept entrées pour comprendre le siècle.</p>
+        <div class="divider" aria-hidden="true">
+          <svg><use href="img/icons.svg#i-fleur" /></svg>
+        </div>
+
+        <div class="split">
+          <nav class="frame toc" aria-labelledby="toc-title">
+            <h2 id="toc-title">Sommaire</h2>
+            <ul>
+            <li><a class="toc__link" href="#a0">Classes et morale</a></li>
+            <li><a class="toc__link" href="#a1">Réformes et Parlement</a></li>
+            <li><a class="toc__link" href="#a2">Vapeur, fer et chemins de fer</a></li>
+            <li><a class="toc__link" href="#a3">Crinolines et redingotes</a></li>
+            <li><a class="toc__link" href="#a4">Le roman, art populaire</a></li>
+            <li><a class="toc__link" href="#a5">Préraphaélites et gravure</a></li>
+            <li><a class="toc__link" href="#a6">Maison, rue et table</a></li>
+            </ul>
+          </nav>
+
+          <div class="stack">
+            <article class="frame article" id="a0">
+              <span class="badge">Société</span>
+              <h2 class="article__title">Classes et morale</h2>
+              <p>La société est très hiérarchisée : aristocratie terrienne, classes moyennes en plein essor, ouvriers des villes. Le foyer et la respectabilité deviennent des valeurs centrales.</p>
+            </article>
+            <article class="frame article" id="a1">
+              <span class="badge">Politique</span>
+              <h2 class="article__title">Réformes et Parlement</h2>
+              <p>Plusieurs lois de réforme élargissent progressivement le droit de vote. La monarchie constitutionnelle s’appuie sur un Parlement dont le rôle grandit.</p>
+            </article>
+            <article class="frame article" id="a2">
+              <span class="badge">Industrie</span>
+              <h2 class="article__title">Vapeur, fer et chemins de fer</h2>
+              <p>La Grande-Bretagne devient l’atelier du monde. Le rail, le textile et la sidérurgie transforment paysages et villes.</p>
+            </article>
+            <article class="frame article" id="a3">
+              <span class="badge">Mode</span>
+              <h2 class="article__title">Crinolines et redingotes</h2>
+              <p>Corsets, crinolines puis tournures dessinent la silhouette féminine ; les hommes adoptent le costume sombre et le haut-de-forme.</p>
+            </article>
+            <article class="frame article" id="a4">
+              <span class="badge">Littérature</span>
+              <h2 class="article__title">Le roman, art populaire</h2>
+              <p>Dickens, les sœurs Brontë, Stevenson ou Wilde font du roman le divertissement majeur. Feuilletons et bibliothèques de prêt élargissent le public.</p>
+            </article>
+            <article class="frame article" id="a5">
+              <span class="badge">Art</span>
+              <h2 class="article__title">Préraphaélites et gravure</h2>
+              <p>Les préraphaélites cherchent la précision et la couleur ; la gravure et la photographie naissante diffusent l’image dans les foyers.</p>
+            </article>
+            <article class="frame article" id="a6">
+              <span class="badge">Vie quotidienne</span>
+              <h2 class="article__title">Maison, rue et table</h2>
+              <p>L’éclairage au gaz, les omnibus puis le métro changent la vie urbaine ; le thé de l’après-midi rythme les journées aisées.</p>
+            </article>
+            <p class="callout">Les dates et faits sont rédigés par une IA : à recouper avec des sources publiées avant toute diffusion.</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>Le Cabinet Victorien, site pédagogique. Aucun texte de livre n’est reproduit.</p>
+      </div>
+    </footer>
+  </body>
+</html>
